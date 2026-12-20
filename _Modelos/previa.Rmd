@@ -1,0 +1,32 @@
+---
+title: "Prévia local do Observatório"
+output:
+  html_document:
+    theme: flatly
+    self_contained: true
+---
+
+<style>
+.main-container {max-width: 780px !important; padding: 5vh 5vw;}
+h1.title {font-size: 16px; color: #146455; letter-spacing: .04em;}
+h2 {font-weight: 700; margin-top: 1.25em;}
+p, li {font-size: 17px; line-height: 1.55;}
+</style>
+
+## `r htmltools::htmlEscape(programa$previa$observatorio)`
+
+`r htmltools::htmlEscape(programa$previa$programa)`
+
+**Página do programa** · `r htmltools::htmlEscape(programa$site_ppg)`  
+**Endereço de publicação** · `r htmltools::htmlEscape(programa$href)`
+
+---
+
+### Como iniciar a coleta
+
+1. Confira os dados acima em `_programa.yml` e revise o menu direito.
+2. Coloque um relatório de conferência da Sucupira por ano em `Sucupira/AAAA/`.
+3. Preencha os modelos necessários em `_Modelos/PPG/` e copie os arquivos preenchidos para `PPG/`.
+4. Consulte `_LEIA-ME.md` antes de executar o build completo.
+
+Esta prévia aparece enquanto não houver planilhas anuais da Sucupira.
