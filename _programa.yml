@@ -1,0 +1,34 @@
+---
+# Endereços usados nas páginas e nos relatórios deste programa.
+href: https://ppgfisiouftmufu.github.io/ObservatorioUFTM_UFU/
+repository_url: &repositorio https://github.com/ppgfisiouftmufu/ObservatorioUFTM_UFU
+site_ppg: &site_ppg https://www.uftm.edu.br/stricto-sensu/ppgfisio
+previa:
+  observatorio: "Observatório PPGFisio"
+  programa: "Programa de Pós-Graduação em Fisioterapia"
+  imagem: "observatorio.png"
+
+# Mantenha *site_ppg e *repositorio para reutilizar os campos acima.
+navbar:
+  right:
+    - text: ""
+      icon: "fa-share-nodes"
+      menu:
+        - text: "E-mail"
+          icon: "fa-envelope"
+          href: [mailto:ppgfisio@uftm.edu.br]
+        - text: "Site"
+          icon: "fa-globe"
+          href: [*site_ppg]
+        - text: "Instagram"
+          icon: "fa-instagram"
+          href: [https://www.instagram.com/ppgfisioterapia]
+        - text: "Facebook"
+          icon: "fa-facebook"
+          href: [https://pt-br.facebook.com/ppgfisiouftmufu]
+        - text: "Observatório CAPES"
+          icon: "fa-binoculars"
+          href: [https://sucupira-v2.capes.gov.br/observatorio/detalhamento/programas/206694]
+    - text: ""
+      icon: "fa-github"
+      href: [*repositorio]
